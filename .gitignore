@@ -48,6 +48,9 @@ nosetests.xml
 .env
 .env.*
 !.env.example
+lab/.env
+!lab/.env.example
+lab/auth.log
 *.pem
 *.key
 *.p12
