@@ -1,4 +1,4 @@
-# PRD — DetectLab (working name)
+# PRD — AuthLoom
 
 **Product Requirements Document · v0.1 draft · 2026-12-06**
 **Owner:** Batel · **Mentor review:** Claude
@@ -11,7 +11,7 @@
 
 ## 1. Summary
 
-DetectLab is a detection engine and research lab for security logs. It reads raw logs, turns them into structured events, runs **detection rules written as code**, and produces alerts mapped to **MITRE ATT&CK** techniques.
+AuthLoom is a detection engine and research lab for security logs. It reads raw logs, turns them into structured events, runs **detection rules written as code**, and produces alerts mapped to **MITRE ATT&CK** techniques.
 
 Every feature follows the same cycle:
 **research an attack → reproduce it in an isolated lab → analyze the traces it leaves → write a detection rule → prove the rule works with tests.**
@@ -101,7 +101,7 @@ Output formats: a readable table in the terminal, and JSON (`--format json`) for
 
 ### 6.6 CLI
 ```
-detectlab scan --log samples/auth.log --rules rules/ [--format table|json] [--year 2026] [--tz UTC]
+authloom scan --log samples/auth.log --rules rules/ [--format table|json] [--year 2026] [--tz UTC]
 ```
 Exit code `0` = no alerts, `1` = alerts found, `2` = error (useful for automation later).
 At the end, print a summary: lines read, events parsed, lines skipped, alerts by severity.
@@ -138,8 +138,8 @@ Log content is **attacker-controlled** — an attacker chooses the username they
 ## 10. Proposed repository structure
 
 ```
-detectlab/
-├── src/detectlab/
+authloom/
+├── src/authloom/
 │   ├── cli.py            # command-line entry point
 │   ├── models.py         # Event and Alert data classes
 │   ├── parsers/
@@ -176,7 +176,7 @@ detectlab/
 
 ## 12. Open questions
 
-1. Final project name?
+1. ~~Final project name?~~ ✅ Decided: **AuthLoom** (see DECISIONS.md, ADR-002).
 2. Default thresholds — keep the values above, or make them configurable per environment from day one?
 3. Timestamps: is "year + timezone from CLI options" good enough for the MVP?
 4. License for the public repo (MIT suggested).
