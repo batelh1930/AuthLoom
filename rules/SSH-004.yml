@@ -1,0 +1,14 @@
+id: SSH-004
+title: Direct root login over SSH
+severity: high
+mitre:
+  - T1078.003
+type: threshold
+match:
+  event_type:
+    - ssh_accepted_password
+    - ssh_accepted_publickey
+  user: root
+group_by: src_ip
+threshold: 1
+window: 1m

@@ -1,0 +1,33 @@
+Dec  6 09:58:12 webserver CRON[1102]: (root) CMD (/usr/lib/sysstat/sa1 1 1)
+Dec  6 10:01:04 webserver sshd[2201]: Accepted publickey for deploy from 192.0.2.15 port 49822 ssh2
+Dec  6 10:02:18 webserver systemd[1]: Started Session 17 of user deploy.
+Dec  6 10:05:41 webserver sshd[2210]: Accepted password for alice from 192.0.2.10 port 51234 ssh2
+Dec  6 10:05:42 webserver systemd[1]: Started Session 18 of user alice.
+Dec  6 10:08:03 webserver sshd[2218]: Failed password for bob from 198.51.100.20 port 44321 ssh2
+Dec  6 10:09:15 webserver sshd[2225]: Accepted publickey for alice from 192.0.2.10 port 51240 ssh2
+Dec  6 10:11:02 webserver sudo[2301]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/bin/systemctl status ssh
+Dec  6 10:12:44 webserver sshd[2234]: Accepted password for charlie from 192.0.2.30 port 50112 ssh2
+Dec  6 10:14:20 webserver sshd[2240]: Failed password for admin from 198.51.100.45 port 39001 ssh2
+Dec  6 10:15:01 webserver pam_unix(cron:session): session opened for user root by (uid=0)
+Dec  6 10:15:01 webserver CRON[2405]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Dec  6 10:15:01 webserver pam_unix(cron:session): session closed for user root
+Dec  6 10:17:05 webserver sshd[2251]: Invalid user noone from 203.0.113.50 port 40001
+Dec  6 10:18:33 webserver sshd[2260]: Accepted publickey for admin from 192.0.2.5 port 52010 ssh2
+Dec  6 10:20:10 webserver sshd[3101]: Failed password for root from 203.0.113.77 port 41010 ssh2
+Dec  6 10:20:28 webserver sshd[3102]: Failed password for root from 203.0.113.77 port 41011 ssh2
+Dec  6 10:20:41 webserver sshd[3103]: Failed password for admin from 203.0.113.77 port 41012 ssh2
+Dec  6 10:20:55 webserver sshd[3104]: Failed password for admin from 203.0.113.77 port 41013 ssh2
+Dec  6 10:21:08 webserver sshd[3105]: Failed password for alice from 203.0.113.77 port 41014 ssh2
+Dec  6 10:21:19 webserver sshd[3106]: Failed password for bob from 203.0.113.77 port 41015 ssh2
+Dec  6 10:21:33 webserver sshd[3107]: Failed password for deploy from 203.0.113.77 port 41016 ssh2
+Dec  6 10:21:47 webserver sshd[3108]: Failed password for charlie from 203.0.113.77 port 41017 ssh2
+Dec  6 10:22:02 webserver sshd[3109]: Failed password for root from 203.0.113.77 port 41018 ssh2
+Dec  6 10:22:18 webserver sshd[3110]: Failed password for oracle from 203.0.113.77 port 41019 ssh2
+Dec  6 10:22:45 webserver sshd[3111]: Accepted password for alice from 203.0.113.77 port 41020 ssh2
+Dec  6 10:23:14 webserver sshd[2288]: Accepted password for alice from 192.0.2.10 port 51302 ssh2
+Dec  6 10:24:01 webserver systemd[1]: Started Session 42 of user alice.
+Dec  6 10:26:40 webserver sshd[2295]: Failed password for bob from 198.51.100.20 port 44400 ssh2
+Dec  6 10:28:55 webserver sshd[2308]: Accepted publickey for deploy from 192.0.2.15 port 49890 ssh2
+Dec  6 10:30:12 webserver sudo[2450]:   deploy : TTY=pts/1 ; PWD=/var/www ; USER=root ; COMMAND=/bin/journalctl -u nginx
+Dec  6 10:32:08 webserver sshd[2315]: Accepted password for charlie from 192.0.2.30 port 50201 ssh2
+Dec  6 10:35:22 webserver sshd[2401]: Accepted password for root from 198.51.100.99 port 45001 ssh2

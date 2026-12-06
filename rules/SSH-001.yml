@@ -1,0 +1,11 @@
+id: SSH-001
+title: SSH brute force from a single source
+severity: medium
+mitre:
+  - T1110.001
+type: threshold
+match:
+  event_type: ssh_failed_password
+group_by: src_ip
+threshold: 10
+window: 5m

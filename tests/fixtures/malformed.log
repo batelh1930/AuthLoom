@@ -1,0 +1,3 @@
+not a syslog line at all
+Dec  6 10:00:00 webserver kernel: something else happened
+Dec  6 99:99:99 webserver sshd[1]: Failed password for bob from 198.51.100.20 port 44321 ssh2

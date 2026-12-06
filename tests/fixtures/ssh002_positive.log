@@ -1,0 +1,6 @@
+Dec  6 10:20:01 lab sshd[1001]: Failed password for root from 203.0.113.88 port 41001 ssh2
+Dec  6 10:20:02 lab sshd[1002]: Failed password for admin from 203.0.113.88 port 41002 ssh2
+Dec  6 10:20:03 lab sshd[1003]: Failed password for alice from 203.0.113.88 port 41003 ssh2
+Dec  6 10:20:04 lab sshd[1004]: Failed password for bob from 203.0.113.88 port 41004 ssh2
+Dec  6 10:20:05 lab sshd[1005]: Failed password for deploy from 203.0.113.88 port 41005 ssh2
+Dec  6 10:20:30 lab sshd[1006]: Accepted password for alice from 203.0.113.88 port 41006 ssh2

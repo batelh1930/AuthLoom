@@ -1,0 +1,17 @@
+id: SSH-002
+title: Successful login after brute force
+severity: high
+mitre:
+  - T1110
+  - T1078
+type: sequence
+match:
+  first:
+    event_type: ssh_failed_password
+    count: 5
+  then:
+    event_type:
+      - ssh_accepted_password
+      - ssh_accepted_publickey
+group_by: src_ip
+window: 10m

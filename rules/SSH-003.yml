@@ -1,0 +1,12 @@
+id: SSH-003
+title: Password spraying from a single source
+severity: medium
+mitre:
+  - T1110.003
+type: threshold
+match:
+  event_type: ssh_failed_password
+group_by: src_ip
+distinct: user
+threshold: 5
+window: 10m
